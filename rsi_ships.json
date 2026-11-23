@@ -630,6 +630,11 @@
     "usd": 210
   },
   {
+    "name": "Hyūn",
+    "manufacturer": "Gatac Manufacture",
+    "usd": 220
+  },
+  {
     "name": "Idris-P",
     "manufacturer": "Aegis Dynamics",
     "usd": 1900
@@ -867,7 +872,7 @@
   {
     "name": "Prospector",
     "manufacturer": "MISC",
-    "usd": 155
+    "usd": 175
   },
   {
     "name": "Prowler",

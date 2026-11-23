@@ -135,7 +135,7 @@
     },
     {
       "uex": 293,
-      "name": "Roberts Space Industries Skylark"
+      "name": "RSI Skylark"
     },
     {
       "uex": 48,
@@ -660,6 +660,10 @@
       "uex": 107
     },
     {
+      "rsi": "Hyūn",
+      "uex": null
+    },
+    {
       "rsi": "Idris-P",
       "uex": 109
     },
@@ -717,7 +721,7 @@
     },
     {
       "rsi": "Marauder",
-      "uex": null
+      "uex": 294
     },
     {
       "rsi": "MDC",

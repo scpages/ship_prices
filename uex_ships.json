@@ -2283,6 +2283,12 @@
     "rent": []
   },
   {
+    "id": 294,
+    "name": "Drake Marauder",
+    "buy": [],
+    "rent": []
+  },
+  {
     "id": 127,
     "name": "Drake MULE",
     "buy": [
@@ -3822,12 +3828,6 @@
     "rent": []
   },
   {
-    "id": 293,
-    "name": "Roberts Space Industries Skylark",
-    "buy": [],
-    "rent": []
-  },
-  {
     "id": 15,
     "name": "RSI Apollo Medivac",
     "buy": [
@@ -4281,6 +4281,12 @@
         "location": "Lorville · New Deal - Teasa Spaceport - Lorville"
       }
     ],
+    "rent": []
+  },
+  {
+    "id": 293,
+    "name": "RSI Skylark",
+    "buy": [],
     "rent": []
   },
   {
