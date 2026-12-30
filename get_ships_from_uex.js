@@ -3,7 +3,7 @@
 // and write a clean uex_ships.json. Source of truth for aUEC prices & locations.
 const fs = require("fs");
 
-const BASE = "https://api.uexcorp.space/2.0";
+const BASE = process.env.UEX_BASE_URL || "https://api.uexcorp.space/2.0";
 const HEADERS = { "Accept": "application/json", "User-Agent": "scpages-ship-prices/1.0" };
 
 async function get(path) {
