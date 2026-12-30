@@ -54,24 +54,16 @@
       "name": "Anvil Auxilia"
     },
     {
+      "uex": 32,
+      "name": "Anvil Ballista Snowblind"
+    },
+    {
       "uex": 223,
       "name": "Anvil F7A Hornet Mk II"
     },
     {
       "uex": 222,
       "name": "Anvil F8C Lightning Executive Edition"
-    },
-    {
-      "uex": 30,
-      "name": "Anvil HM6 Ballista"
-    },
-    {
-      "uex": 44,
-      "name": "Anvil HM6 Centurion"
-    },
-    {
-      "uex": 177,
-      "name": "Anvil HM6 Spartan"
     },
     {
       "uex": 258,
@@ -212,12 +204,10 @@
       "uex": 14
     },
     {
-      "rsi": "Anvil Ballista Dunestalker",
-      "uex": 31
-    },
-    {
-      "rsi": "Anvil Ballista Snowblind",
-      "uex": 32
+      "rsi": null,
+      "uex": 31,
+      "usd": 140,
+      "_note": "Anvil HM6 Ballista Dunestalker — removed from RSI, UEX-only"
     },
     {
       "rsi": "Apollo Medivac",
@@ -312,8 +302,8 @@
       "uex": 29
     },
     {
-      "rsi": "Ballista",
-      "uex": 32
+      "rsi": "HM6 Ballista",
+      "uex": 30
     },
     {
       "rsi": "Basher",
@@ -364,8 +354,8 @@
       "uex": 41
     },
     {
-      "rsi": "Centurion",
-      "uex": null
+      "rsi": "HM6 Centurion",
+      "uex": 44
     },
     {
       "rsi": "Clipper",
@@ -748,16 +738,18 @@
       "uex": 276
     },
     {
-      "rsi": "MPUV Cargo",
+      "rsi": "MPUV",
       "uex": 125
     },
     {
-      "rsi": "MPUV Personnel",
-      "uex": 126
+      "rsi": null,
+      "uex": 126,
+      "usd": 40
     },
     {
-      "rsi": "MPUV Tractor",
-      "uex": 227
+      "rsi": null,
+      "uex": 227,
+      "usd": 40
     },
     {
       "rsi": "MTC",
@@ -988,8 +980,8 @@
       "uex": null
     },
     {
-      "rsi": "Spartan",
-      "uex": null
+      "rsi": "HM6 Spartan",
+      "uex": 177
     },
     {
       "rsi": "SRV",
