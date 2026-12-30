@@ -67,6 +67,22 @@ const rows = relation.map(rel => {
   return { mfr, ship, usd, buy: uex ? uex.buy : null, rent: uex ? uex.rent : null };
 });
 
+// Auto-add RSI ships not covered by the relation file.
+const mappedRsi = new Set(
+  relation.filter(r => r.rsi != null).map(r => String(r.rsi).trim().toLowerCase())
+);
+const autoAdded = [];
+for (const s of rsiShips) {
+  if (mappedRsi.has(s.name.trim().toLowerCase())) continue;
+  const mfr = MFR_SHORT[s.manufacturer] || s.manufacturer || "";
+  rows.push({ mfr, ship: s.name.trim(), usd: s.usd, buy: null, rent: null });
+  autoAdded.push(s.name);
+}
+if (autoAdded.length) {
+  console.log(`Auto-added ${autoAdded.length} new RSI ship(s) not in relation_uex-rsi.json:`);
+  for (const n of autoAdded) console.log(`  + ${n}`);
+}
+
 // Rule: every ship on the list must have a USD price (see NOTES.md).
 const missingUsd = rows.filter(r => !r.usd).map(r => `${r.mfr} ${r.ship}`);
 if (missingUsd.length) {

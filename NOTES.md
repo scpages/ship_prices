@@ -54,13 +54,22 @@ Galaxy, Retaliator), ground vehicles (HM6, ATLS variants), paint/special edition
 - a NOTE listing any UEX vehicle that is neither mapped in `ships[]` nor in
   `blacklist[]` (i.e. a newly added UEX vehicle that needs a decision).
 
+## Auto-add for new RSI ships
+
+New ships that appear in `rsi_ships.json` but have no entry in `relation_uex-rsi.json`
+are **automatically included** on the page with their RSI pledge price. They show up
+with no aUEC data until a relation entry maps them to a UEX id. The generator logs
+each auto-added ship so they can be reviewed and optionally added to the relation
+(to pick up UEX in-game prices) or blacklisted (if they shouldn't appear).
+
 ## Adding / updating a ship
 
 1. `./update.sh` to refresh `rsi_ships.json` and `uex_ships.json`.
 2. Run `./main.sh`; act on any WARNING/NOTE it prints.
 3. For a new ship: find its RSI `name` and/or UEX `id`, add `{ "rsi": ..., "uex": ... }`
    to `ships[]` (with a `usd` if it has no RSI price). For a non-ship, add it to
-   `blacklist[]` instead.
+   `blacklist[]` instead. (New RSI ships appear automatically even without this step,
+   but adding a relation entry enables UEX in-game price lookups.)
 4. Review `git diff`, commit.
 
 ## Matching gotchas
