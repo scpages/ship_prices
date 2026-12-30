@@ -3,7 +3,8 @@
 // write a clean rsi_ships.json. Source of truth for the dollar price of a ship.
 const fs = require("fs");
 
-const URL = "https://robertsspaceindustries.com/pledge-store/api/upgrade/v2/graphql";
+const RSI_BASE = process.env.RSI_BASE_URL || "https://robertsspaceindustries.com";
+const URL = `${RSI_BASE}/pledge-store/api/upgrade/v2/graphql`;
 const QUERY = [{
   operationName: "initShipUpgrade",
   variables: {},
